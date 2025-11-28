@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Task Planner</h1>
+        </header>
+
+        <div class="controls">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Enter a new task...">
+                <button id="addTaskBtn">Add Task</button>
+            </div>
+
+            <div class="filter-sort-group">
+                <select id="filterSelect">
+                    <option value="all">All Tasks</option>
+                    <option value="active">Active</option>
+                    <option value="completed">Completed</option>
+                </select>
+
+                <select id="sortSelect">
+                    <option value="custom">Custom Order</option>
+                    <option value="title">Sort by Title</option>
+                    <option value="date">Sort by Date</option>
+                    <option value="status">Sort by Status</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="bulk-actions" id="bulkActions">
+            <span class="bulk-actions-text" id="bulkActionsText">0 tasks selected</span>
+            <button class="btn-small" id="bulkCompleteBtn">Mark Complete</button>
+            <button class="btn-small btn-delete" id="bulkDeleteBtn">Delete</button>
+        </div>
+
+        <div class="task-list" id="taskList">
+            <div class="empty-state">
+                <div class="empty-state-icon">📝</div>
+                <p>No tasks yet. Add one to get started!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
